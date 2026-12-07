@@ -1,0 +1,15 @@
+name: Keep Service Awake
+
+on:
+  schedule:
+    # Запуск каждые 10 минут (рекомендуемый интервал)
+    - cron: '*/10 * * * *'
+  workflow_dispatch: # Позволяет запускать вручную для теста
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping the server
+        run: |
+          curl -fsS --max-time 60 -o /dev/null "https://cromulon9-main.layero.app/" || echo "Ping failed"
