@@ -16,6 +16,6 @@
 
 ```env
 PORT=3000
-SECRET_HASH=ваш_секретный_ntlm_хэш
+SECRET_HASH=ntlm_хэш
 SESSION_SECRET=любая_случайная_строка_для_подписи_сессий
-FLAG=cybercamp{your_awesome_flag_here}
+FLAG={**********}
